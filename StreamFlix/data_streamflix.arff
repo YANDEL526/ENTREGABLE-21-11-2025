@@ -1,0 +1,12 @@
+@relation dataset_streamflix
+
+@attribute id_usuario numeric
+@attribute id_pelicula numeric
+@attribute rating {1,2,3,4,5}
+@attribute genero {Acción,'Ciencia Ficción',Terror,Drama}
+
+@data
+1,1,5,Acción
+1,4,4,Drama
+2,1,3,Acción
+3,3,5,Terror
